@@ -6,7 +6,6 @@ Get a code ($100 Azure credit) from David, Harry or Nolan
 
 Goto [http://www.microsoftazurepass.com/](http://www.microsoftazurepass.com/)
 
-
 Enter Country (United States)
 and the code
 
