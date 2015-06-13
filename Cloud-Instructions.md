@@ -20,18 +20,15 @@
 12. brings you to 'dashboard'.
 13. In separate window, goto vm depot:
 - https://vmdepot.msopentech.com/List/Index?sort=Featured
-
 14. search nitrc
 - deployed NITRC VM
 - asks you to sign in
 - windows access
 - provide name and email
 - brings you to configure Azure subscriptions profile page
-
 15. can download your Azure publish settings file and save it locally
 16. back to deploy page
 17. drag 'publish setting' file onto page
-
 18. create initial user account
 - username and password, and configure instance details (under 'advanced' toggle)
 - takes about 30 minutes...
